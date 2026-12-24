@@ -34,8 +34,8 @@
 class ChangeFabric < Formula
   desc "Claude Code skills-and-hooks toolkit (cf shim) installer"
   homepage "https://changefabric.org"
-  url "https://github.com/change-fabric/change-fabric/archive/refs/tags/skills/v0.83.0.tar.gz"
-  sha256 "a2acb53edb49e200bcf13ceab48c109ca41c240c4296ad9b944fa80d9fa17ab0"
+  url "https://github.com/change-fabric/change-fabric/archive/refs/tags/skills/v0.84.0.tar.gz"
+  sha256 "7d6cc3cca3ff76686bb70f3e9d2e1bb46b0992f8bc2ed98cba1bce01816a0912"
   license "MIT"
 
   # install.rb uses endless method definitions (`def bin = File.join(...)`),
